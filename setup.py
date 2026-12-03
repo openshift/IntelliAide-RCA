@@ -66,6 +66,7 @@ setup(
             "black>=21.0",
             "flake8>=3.8",
             "mypy>=0.800",
+            "httpx2>=2.0",
         ],
     },
     entry_points={
