@@ -54,6 +54,7 @@ dev = [
     "flake8>=3.8",
     "mypy>=0.800",
     "pre-commit>=2.0.0",
+    "httpx2>=2.0",
 ]
 
 [project.scripts]
