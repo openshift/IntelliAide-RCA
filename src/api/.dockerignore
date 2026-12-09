@@ -6,9 +6,6 @@ __pycache__
 *.docx
 *.txt
 !requirements.txt
-Experiments_Folder.txt
-LLD_ORCHESTRATOR_TOOLS_PROMPTS.docx
-AGENTIC_FRAMEWORK_DOCUMENTATION.md
 # Large log files — do NOT bake into image
 *_service_*.txt
 current_*.txt
